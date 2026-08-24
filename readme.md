@@ -47,5 +47,3 @@ Setup:
 - Each command = markdown file with prompt template
 
 Respects flat Topics folder, MOCs for hubs, heavy interlinking.
-
-Happy to share command templates if interested.

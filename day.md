@@ -10,7 +10,7 @@ Interactive daily note capture:
 - **Create new topic ONLY if** person/concept/project genuinely new to vault
 - Fast searches - batch Grep operations to find existing topics quickly
 
-1. **Listen** to what Ashish shares about his day
+1. **Listen** to what I share about his day
 2. **Ask 1-2 follow-up questions** to clarify or deepen:
    - Key decisions or insights
    - Connections to ongoing projects (Kulp.AI, Platoona)

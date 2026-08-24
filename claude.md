@@ -3,8 +3,7 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Repository Context
-
-This is **Ashish Kulkarni's personal Obsidian vault** - a second brain knowledge management system for the Founder & CEO of Kulp.AI & Platoona.
+**Personal Obsidian vault** - a second brain knowledge management system for the Founder & CEO of Kulp.AI & Platoona.
 
 **Primary Purpose:** Personal knowledge base with networked thinking, daily journaling, and graph-based idea discovery.
 
@@ -94,7 +93,6 @@ Templates/     → Note templates for consistency
 - MOCs: Descriptive with context (e.g., `Start Here.md`, `Platoona Development.md`)
 - Templates: Simple descriptive names (e.g., `Daily Note.md`, `Topic.md`)
 
-## Ashish's Personal Preferences
 
 ### Content Style
 - **ULTRA SHORT AND CONCISE** - Prefer brevity over lengthy explanations
@@ -130,15 +128,15 @@ Templates/     → Note templates for consistency
 
 ## What NOT to Do
 
-❌ Create subfolders in `Topics/` (breaks the flat structure principle)
-❌ Organize by date/month folders (defeats networked thinking purpose)
-❌ Create standalone notes without any `[[wiki links]]` (isolates from graph)
-❌ Mix organizational systems (this is link-based, not folder-based)
-❌ Modify `.obsidian/` config files without understanding impact on templates
-❌ Write lengthy paragraphs in topic notes (use bullets instead)
-❌ Write long sections/explanations (>5 bullets = too long, break down further)
-❌ Write complete sentences when fragments work ("Auto-gen pages" not "Automatically generate pages")
-❌ Leave topic notes empty or with just frontmatter (always add content)
-❌ Create topics without linking them to at least 2-3 other topics
-❌ Write nouns without [[wiki links]] - aggressive linking is the foundation of networked thinking
-❌ Write essay-style content for internal vault notes (only for external deliverables)
+Create subfolders in `Topics/` (breaks the flat structure principle)
+Organize by date/month folders (defeats networked thinking purpose)
+Create standalone notes without any `[[wiki links]]` (isolates from graph)
+Mix organizational systems (this is link-based, not folder-based)
+Modify `.obsidian/` config files without understanding impact on templates
+Write lengthy paragraphs in topic notes (use bullets instead)
+Write long sections/explanations (>5 bullets = too long, break down further)
+Write complete sentences when fragments work ("Auto-gen pages" not "Automatically generate pages")
+Leave topic notes empty or with just frontmatter (always add content)
+Create topics without linking them to at least 2-3 other topics
+Write nouns without [[wiki links]] - aggressive linking is the foundation of networked thinking
+Write essay-style content for internal vault notes (only for external deliverables)
